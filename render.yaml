@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: relay-ndr-rescue
+    runtime: docker
+    repo: https://github.com/archana-cse75/relay-ndr-rescue
+    branch: main
+    plan: free
+    autoDeployTrigger: "off"
+    healthCheckPath: /health
+    envVars:
+      - key: OPS_PASSWORD
+        generateValue: true
+      - key: DATA_SECRET
+        generateValue: true
+      - key: PUBLIC_DEMO
+        value: "true"
+      - key: EVAL_ENABLED
+        value: "true"

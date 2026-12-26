@@ -1,0 +1,9 @@
+{
+  "default": {
+    "tone": "direct",
+    "languages": ["en", "hi", "ta", "hinglish"],
+    "actions": ["reattempt", "address_update", "rto", "prepaid"]
+  },
+  "Wakefit": { "tone": "warm" },
+  "Mamaearth": { "tone": "warm" }
+}
